@@ -1,0 +1,14 @@
+**/.meta/attachments/
+**/.meta/local/
+/meta/
+/qmd/
+/stripped/
+/plugins/
+/logs/
+/ui.json
+/dist/
+/dist-site/
+/build/
+/.output/
+/.tanstack/
+/.vite/

@@ -1,0 +1,11 @@
+title: diffwiki-e2e
+path: .
+contributions:
+  mode: contributors-only
+learning:
+  branchPrefix: learning/
+  topics:
+    recipes:
+      - recipes/**
+    styleguide:
+      - styleguide/**
