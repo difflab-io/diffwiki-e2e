@@ -3,7 +3,7 @@
 <!-- diffwiki:meta:start -->
 ## Raw sources
 
-No raw sources captured.
+- [session-learning · 20261225-web-provenance (Web Provenance)](../recipes/phase5-20261225022758-4897ea-web-page/.meta/records/20261225-web-provenance.md) — `recipes/phase5-20261225022758-4897ea-web-page`
 
 ## Dream learnings
 
