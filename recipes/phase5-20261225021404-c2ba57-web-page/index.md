@@ -5,4 +5,4 @@ status: draft
 ---
 # Live Web Page
 
-Initial web draft.
+Edited through live Hono web API.
