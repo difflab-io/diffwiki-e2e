@@ -1,7 +1,9 @@
 # Sources for diffwiki-e2e:recipes/setup
 
 <!-- diffwiki:meta:start -->
+Wiki: [wiki sources](../../../.meta/META.md)
+
 ## Active
 
-- [session-learning · 20261224-seed-setup (Seed Setup)](records/20261224-seed-setup.md)
+No page source history captured.
 <!-- diffwiki:meta:end -->
